@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            /* background-color: rgb(129, 129, 129); */
+        }
+
+        .quiz {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(15px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            border: 1px solid whitesmoke;
+            width: 50%;
+            padding: 40px 10px;
+            border-radius: 15px;
+        }
+
+        .btn {
+            text-align: start;
+            width: 100%;
+            /* border: 1px solid black; */
+            padding: 20px 10px;
+            border-radius: 10px;
+            margin: 10px 0;
+            display: flex;
+            align-items: center;
+            border: none;
+        }
+
+        .btn:disabled {
+            cursor: no-drop;
+        }
+
+        input {
+            margin: 0 5px;
+            width: 20px;
+            height: 20px;
+        }
+
+        .correct {
+            background-color: rgba(0, 128, 0, 0.719);
+        }
+
+        .incorrect {
+            background-color: rgba(255, 0, 0, 0.781);
+        }
+
+        .next {
+            padding: 5px 30px;
+            border-radius: 10px;
+            border: none;
+            margin: 0 auto;
+            display: block;
+        }
+
+        @media (min-width: 320px) and (max-width: 470px) {
+            .quiz {
+                background: rgba(255, 255, 255, 0.1);
+                backdrop-filter: blur(15px);
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+                border: 1px solid whitesmoke;
+                width: 100%;
+                padding: 40px 10px;
+                border-radius: 15px;
+            }
+        }
+        @media (min-width: 481px) and (max-width: 767px) {
+            .quiz {
+                background: rgba(255, 255, 255, 0.1);
+                backdrop-filter: blur(15px);
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+                border: 1px solid whitesmoke;
+                width: 80%;
+                padding: 40px 10px;
+                border-radius: 15px;
+            }
+        }
+        @media (min-width: 768px) and (max-width: 1024px) {
+            .quiz {
+                background: rgba(255, 255, 255, 0.1);
+                backdrop-filter: blur(15px);
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+                border: 1px solid whitesmoke;
+                width: 60%;
+                padding: 40px 10px;
+                border-radius: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="quiz">
+            <h1 class="main-heading">HTML QUIZ</h1>
+            <hr>
+            <h2 class="question">Question write here</h2>
+            <div class="answer-btns">
+                <!-- <div class="btn"> <input type="checkbox" name="" id=""> Answer 1</div>
+                <div class="btn"> <input type="checkbox" name="" id=""> Answer 1</div>
+                <div class="btn"> <input type="checkbox" name="" id=""> Answer 1</div>
+                <div class="btn"> <input type="checkbox" name="" id=""> Answer 1</div> -->
+            </div>
+            <button class="next">Next</button>
+        </div>
+    </div>
+
+
+
+    <script src="./css.js"></script>
+</body>
+
+</html>
